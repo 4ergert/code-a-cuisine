@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green: #396039;
+  --color-accent: #d98c3f;
+  --color-background: #f7f8f5;
+  --color-surface: #fff;
+  --color-text: #242424;
+}

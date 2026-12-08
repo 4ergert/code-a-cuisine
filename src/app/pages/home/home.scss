@@ -1,10 +1,16 @@
 :host {
   display: flex;
-  justify-content: space-between;
-  width: 100%;
-  height: 100vh;
+  justify-content: center;
   background-color: var(--green);
   padding: 0 65px;
+
+}
+
+.home {
+  display: flex;
+  justify-content: space-between;
+  width: min(100%, 1440px);
+  height: 100vh;
 }
 
 main {
@@ -12,15 +18,26 @@ main {
   display: flex;
   flex-direction: column;
   gap: 64px;
+
+  & app-button {
+    width: fit-content;
+    --background: var(--white);
+    --color: var(--green);
+
+    &:hover {
+      --background: #fae0c6;
+    }
+  }
 }
 
 aside {
   margin-top: 103px;
   display: flex;
-  align-items: center;
-  gap: 16px;
+  align-items: end;
+  gap: 42px;
 
   & a {
+    margin-bottom: 4px;
     text-decoration: none;
     color: var(--white);
     font-family: "Ubuntu", sans-serif;
@@ -30,30 +47,34 @@ aside {
     align-items: center;
     gap: 8px;
     transition: gap 0.3s;
-    
+
     &:hover {
       gap: 16px;
     }
   }
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   color: var(--white);
 }
 
 .left {
-  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px 0 126px 0;
 }
 
 .right {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  
+  width: min(100%, 470px);
+
   & img {
-    margin-top: -180px;
-    width: 470px;
-    height: 470px;
+    margin-top: -120px;
     animation: hero-image-enter 700ms ease-out both;
 
     &:nth-child(2) {

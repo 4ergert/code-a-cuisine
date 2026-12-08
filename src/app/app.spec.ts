@@ -24,4 +24,20 @@ describe('App', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.textContent).toContain('home works!');
   });
+
+  it('should navigate to the recipe generator when Get started is clicked', async () => {
+    const fixture = TestBed.createComponent(App);
+    const router = TestBed.inject(Router);
+    await router.navigateByUrl('/');
+    fixture.detectChanges();
+
+    const button = fixture.nativeElement.querySelector('app-button button') as HTMLButtonElement;
+    expect(button.textContent).toContain('Get started');
+    button.click();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    expect(router.url).toBe('/gen-recipe');
+    expect(fixture.nativeElement.textContent).toContain('gen-recipe works!');
+  });
 });

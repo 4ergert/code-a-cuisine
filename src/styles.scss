@@ -1,12 +1,29 @@
-* {
-  margin: 0;
-  padding: 0;
-}
+@use "./styles/fonts";
 
 :root {
   --green: #396039;
-  --color-accent: #d98c3f;
-  --color-background: #f7f8f5;
-  --color-surface: #fff;
-  --color-text: #242424;
+  --white: #faf0e6;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 104px;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+}
+
+h3 {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
 }
